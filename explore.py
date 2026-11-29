@@ -6,9 +6,6 @@
 #3. The single most compelling reason would be that pandas allows you to define a process once and run it repeatedly without having to manually repeat anything. 
 # This is because you can save every step of the analysis in the script. You can open a script easily whenever you need and run the same process again, and it will work just the same. 
 
-
-
-
 print("---Exercise 1---")
 
 import pandas as pd 
@@ -37,7 +34,7 @@ print("---Exercise 4---")
 
 big_south = df[(df['region'] == 'South') & (df['revenue'] > 1000)]
 print(len(big_south))
-
+print(big_south.head())
 
 
 print("---Exercise 5---")
