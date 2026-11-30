@@ -6,5 +6,5 @@
 From this folder:
 
 ```
-python3 customers.py
+python3 explore.py
 ```
